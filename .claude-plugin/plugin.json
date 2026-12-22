@@ -1,0 +1,15 @@
+{
+  "name": "engineering-method",
+  "description": "Reasoning and code-craft discipline for AI coding agents: a six-step diagnostic sequence and enforceable output contracts that replace plausible-guessing with cited observation. Ships the engineering-method skill plus a session-start reminder to use it.",
+  "version": "1.1.0",
+  "author": {
+    "name": "ItsRenji"
+  },
+  "keywords": [
+    "debugging",
+    "diagnosis",
+    "code-review",
+    "engineering-discipline",
+    "root-cause"
+  ]
+}

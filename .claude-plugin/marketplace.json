@@ -1,0 +1,13 @@
+{
+  "name": "itsrenji",
+  "owner": {
+    "name": "ItsRenji"
+  },
+  "plugins": [
+    {
+      "name": "engineering-method",
+      "source": "./",
+      "description": "Reasoning and code-craft discipline for AI coding agents: a six-step diagnostic sequence and enforceable output contracts that replace plausible-guessing with cited observation. Bundles the engineering-method skill and a SessionStart hook that keeps the discipline standing every session."
+    }
+  ]
+}
